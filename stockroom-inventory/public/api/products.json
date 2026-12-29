@@ -1,0 +1,14 @@
+[
+  {"id":"1","sku":"EL-1001","name":"Studio Headphones","category":"Electronics","stock":36,"price":89,"reorderPoint":10,"updatedAt":"2026-12-27T10:00:00Z"},
+  {"id":"2","sku":"OF-1002","name":"Grid Notebook","category":"Office","stock":92,"price":8.5,"reorderPoint":20,"updatedAt":"2026-12-26T11:00:00Z"},
+  {"id":"3","sku":"HM-1003","name":"Ceramic Desk Lamp","category":"Home","stock":7,"price":48,"reorderPoint":10,"updatedAt":"2026-12-28T14:00:00Z"},
+  {"id":"4","sku":"EL-1004","name":"USB-C Hub","category":"Electronics","stock":18,"price":39,"reorderPoint":8,"updatedAt":"2026-12-26T09:00:00Z"},
+  {"id":"5","sku":"OF-1005","name":"Aluminum Pen Set","category":"Office","stock":0,"price":18,"reorderPoint":12,"updatedAt":"2026-12-29T08:00:00Z"},
+  {"id":"6","sku":"HM-1006","name":"Travel Tumbler","category":"Home","stock":48,"price":24,"reorderPoint":10,"updatedAt":"2026-12-25T12:00:00Z"},
+  {"id":"7","sku":"AC-1007","name":"Canvas Carry Bag","category":"Accessories","stock":11,"price":22,"reorderPoint":15,"updatedAt":"2026-12-27T13:00:00Z"},
+  {"id":"8","sku":"EL-1008","name":"Wireless Mouse","category":"Electronics","stock":28,"price":32,"reorderPoint":10,"updatedAt":"2026-12-28T11:00:00Z"},
+  {"id":"9","sku":"AC-1009","name":"Cable Organizer","category":"Accessories","stock":64,"price":9,"reorderPoint":15,"updatedAt":"2026-12-21T12:00:00Z"},
+  {"id":"10","sku":"HM-1010","name":"Wool Desk Mat","category":"Home","stock":14,"price":35,"reorderPoint":8,"updatedAt":"2026-12-26T17:00:00Z"},
+  {"id":"11","sku":"OF-1011","name":"Weekly Planner","category":"Office","stock":5,"price":16,"reorderPoint":15,"updatedAt":"2026-12-27T09:00:00Z"},
+  {"id":"12","sku":"AC-1012","name":"Laptop Sleeve","category":"Accessories","stock":22,"price":29,"reorderPoint":8,"updatedAt":"2026-12-24T12:00:00Z"}
+]
